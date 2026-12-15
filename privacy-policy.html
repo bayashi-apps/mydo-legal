@@ -16,30 +16,29 @@
     h2 { margin: 0 0 12px; font-size: 20px; line-height: 1.4; }
     p { margin: 8px 0; }
     ul { margin: 8px 0; padding-left: 1.4em; }
-    .draft-notice { margin-bottom: 28px; padding: 12px 14px; color: #5c4a00; background: #fff6cc; border: 1px solid #ead98a; border-radius: 12px; font-size: 13px; line-height: 1.6; }
     .meta { color: var(--muted); font-size: 14px; }
     footer { padding-top: 28px; color: var(--muted); font-size: 14px; }
-    a { color: inherit; }
+    a { color: inherit; overflow-wrap: anywhere; }
     @media (max-width: 480px) { main { width: min(100% - 32px, 720px); padding-top: 40px; } section { padding: 24px 0; } }
   </style>
 </head>
 <body>
   <main>
-    <div class="draft-notice" role="note">⚠️ これは公開前のダミー（仮）ページです。正式公開前に内容と連絡先を確認してください。</div>
     <header>
       <h1>MYDO プライバシーポリシー</h1>
       <p class="lead">MYDO（以下「本アプリ」）における情報の取り扱いについて定めます。</p>
-      <p class="meta">制定日：2026年9月2日</p>
+      <p class="meta">制定日：2026年9月2日　更新日：2026年12月15日</p>
     </header>
 
     <section>
       <h2>1. 取得する情報</h2>
       <p>本アプリは、集中時間を記録し、自分のペースを振り返るために、次の情報を端末内に保存します。</p>
       <ul>
-        <li>集中した日時、時間、タグなどの記録</li>
-        <li>ルーティン、時間設定、タグの設定</li>
+        <li>集中の開始・終了日時や集中時間などの記録</li>
+        <li>ルーティンの名前・曜日・時間、タイマー設定、制限画面に表示する言葉や期限</li>
         <li>通知、サウンド、触覚などの設定</li>
-        <li>Family Controlsでユーザーが選択したアプリ・カテゴリの識別情報</li>
+        <li>スクリーンタイムで選択したアプリ・カテゴリ・Webサイトを区別するための識別情報（トークン）</li>
+        <li>緊急解除の利用日時、制限の開始・終了やエラーなどの診断ログ</li>
       </ul>
     </section>
 
@@ -53,11 +52,13 @@
       <p>現在のバージョンでは、上記の情報は原則としてユーザーの端末内に保存され、本アプリの運営者が管理するサーバーへ送信しません。</p>
       <p>Family Controlsおよび通知は、Appleが提供するiOSの仕組みを利用します。Appleのサービス上での情報の取り扱いについては、Appleのプライバシーポリシーをご確認ください。</p>
       <p>法令に基づく場合を除き、ユーザーの情報を第三者へ販売・提供することはありません。</p>
+      <p>本アプリと拡張機能は、端末内の共有領域（App Group）を使って制限の設定や状態、ウィジェット用の日別集計などを共有します。スクリーンタイムの使用状況は、iOSのレポート機能を通じて端末上で表示します。</p>
+      <p>診断ログは動作の確認に使用します。設定からご自身で共有を選んだ場合は、選択した共有先にログが渡ります。共有前に内容をご確認ください。</p>
     </section>
 
     <section>
       <h2>4. 権限について</h2>
-      <p>アプリ制限機能にはFamily Controlsの許可、終了通知には通知の許可が必要です。許可はiPhoneの設定からいつでも変更できます。許可しない場合、一部機能が利用できないことがあります。</p>
+      <p>アプリ制限や使用状況の表示にはスクリーンタイムの許可、集中やルーティンなどの通知には通知の許可が必要です。許可はiPhoneの設定からいつでも変更できます。許可しない場合、一部機能が利用できないことがあります。</p>
     </section>
 
     <section>
@@ -73,8 +74,8 @@
     <section>
       <h2>7. お問い合わせ</h2>
       <p>本ポリシーに関するお問い合わせは、以下までご連絡ください。</p>
-      <p>運営者：MYDO運営チーム（正式名称に差し替えてください）<br>
-      メール：<a href="mailto:contact@example.com">contact@example.com</a>（公開前に実際の連絡先へ差し替えてください）</p>
+      <p>運営者：小林<br>
+      メール：<a href="mailto:kobayasi.toitoitoi@gmail.com">kobayasi.toitoitoi@gmail.com</a></p>
     </section>
 
     <footer>© 2026 MYDO</footer>
